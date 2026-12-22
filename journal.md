@@ -41,3 +41,9 @@ I have completely designed the enclosure using the openscad agent I programmed t
 ![image.png](https://cdn.hackclub.com/01a1f632-55cf-7d0f-a799-4962b952b019/image.png)
 ![image.png](https://cdn.hackclub.com/01a1f632-a6ed-7401-93ae-95b094f576c0/image.png)
 ![image.png](https://cdn.hackclub.com/01a1f633-51bc-739b-a4a1-2a065925047a/image.png)
+
+# (22/12/26) Redesigned the Case and Updated the Repo (30 MIN)
+I made iterations in my previous self made enclosure for the project. It was just few minor adjustments like fixing postions and it was ready to go. I also updated the repo and uploaded the new files and made all the changes as told by my reviewer.
+<img width="1365" height="720" alt="image" src="https://github.com/user-attachments/assets/e50934be-9b29-4879-86c9-67e03127d17e" />
+<img width="389" height="491" alt="image" src="https://github.com/user-attachments/assets/171cd19e-1abe-48de-9f79-5ffb5ad70ae3" />
+
