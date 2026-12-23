@@ -2,9 +2,24 @@
 
 The project makes use of rfid cards  for library cards and a barcode scanner for uploading the books into the database. The rfid library card allows hassle-free issuing and returing of book.
 
-## Circuit
+## Circuit Diagram
 
-<img width="3000" height="2676" alt="circuit_image (1)" src="https://github.com/user-attachments/assets/d24124ea-c855-4e1d-ac9b-c65cacb45949" />
+| ESP32-C3 Pin | Component Connection |
+|---|---|
+| GPIO 0 | TFT RST |
+| GPIO 1 | TFT DC |
+| GPIO 2 | Issue Button |
+| GPIO 3 | RC522 RST |
+| GPIO 4 | Shared SPI SCK |
+| GPIO 5 | Shared SPI MISO |
+| GPIO 6 | Shared SPI MOSI |
+| GPIO 7 | RC522 SDA / SS |
+| GPIO 8 | Return Button |
+| GPIO 9 | Buzzer Driver Signal |
+| GPIO 10 | TFT CS |
+| 3V3 | RC522 VCC, TFT VCC |
+| GND | All Component Grounds |
+
 
 ## Bill Of Materials
 | No. | Component | Qty. | Unit Price | Total |
