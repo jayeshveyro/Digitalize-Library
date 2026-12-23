@@ -18,17 +18,11 @@ The project makes use of rfid cards  for library cards and a barcode scanner for
 | 7 | [Passive Buzzer](https://robu.in/product/1-month-warranty-1248/) | 1 | ₹47 | ₹47 |
 | 8 | [Helett HT410 Barcode Scanner](https://www.amazon.in/helett-HT410-Handheld-Indicator-Induction/dp/B0CBC9G7W2/) | 1 | ₹1,650 | ₹1,650 |
 | 9 | [Printing Legion] | 1 | ₹602 | ₹602 |
-| | | | **Grand Total** | **₹3,261** |
+| | | | **Grand Total** | **₹3,940** |
 	
 	
 	
 ## CAD design
-<img width="1037" height="1600" alt="rough sketch 3d design" src="https://github.com/user-attachments/assets/1354487a-9e8a-44d1-866e-d59c81d77c2c"> 
-  
+<img width="389" height="491" alt="Screenshot 2026-12-22 220630" src="https://github.com/user-attachments/assets/7f7c9711-620f-432e-8450-4ce9a51313c2" />
+<img width="1365" height="720" alt="Screenshot 2026-12-22 220610" src="https://github.com/user-attachments/assets/11dc842f-ceda-4ad3-802d-91bc4f325433" />
 
-
-![image.png](https://cdn.hackclub.com/01a1f632-55cf-7d0f-a799-4962b952b019/image.png)
-
-![image.png](https://cdn.hackclub.com/01a1f632-a6ed-7401-93ae-95b094f576c0/image.png)
-
-![image.png](https://cdn.hackclub.com/01a1f633-51bc-739b-a4a1-2a065925047a/image.png)
