@@ -1,6 +1,13 @@
 #  Digitalize Library 
 
 The project makes use of rfid cards  for library cards and a barcode scanner for uploading the books into the database. The rfid library card allows hassle-free issuing and returing of book.
+# Working of Project
+
+## Issuing the Book   
+The library system works by having separate buttons for issuing and returning books. I think you press issue when you want to check one out then tap the rfid card so it knows the student and shows their details. After scanning the barcode it checks if the book can be taken and if so it confirms on the display with a beep. 
+## Returning the Book 
+Returning follows a similar process but starts with the return button instead. The student card is scanned again and then the book barcode. It only allows it if it matches what was issued before. 
+
 
 ## Circuit Diagram
 
