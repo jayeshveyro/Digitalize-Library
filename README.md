@@ -29,7 +29,7 @@ The project makes use of rfid cards  for library cards and a barcode scanner for
    D)Adafruit_ILI9341.h
 3. Downlod the ESP32 Boards Library by Espressif from Boards Manager
 4. Downlod the Code from the Repo.
-5. Open it and connect your Arduino UNO by USB Cable.
+5. Open it and connect your XIAO ESP32 C3  by USB Cable.
 6. Select Board and Port for Uploading the Code.
 7. Click the Upload Button and you are ready to go!
 
